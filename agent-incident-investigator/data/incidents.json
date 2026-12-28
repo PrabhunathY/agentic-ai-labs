@@ -1,0 +1,72 @@
+{
+  "payment-api": {
+    "metrics": {
+      "5xx_rate": "12%",
+      "since": "10:05"
+    },
+    "logs": [
+      "10:05 ERROR KeyError: 'DB_HOST'",
+      "10:06 ERROR database connection failed"
+    ],
+    "deployments": [
+      {
+        "version": "v42",
+        "time": "10:03",
+        "previous": "v41",
+        "change": "config refactor"
+      }
+    ]
+  },
+  "order-api": {
+    "metrics": {
+      "5xx_rate": "9%",
+      "since": "14:20"
+    },
+    "logs": [
+      "14:20 ERROR TLS certificate expired"
+    ],
+    "deployments": [
+      {
+        "version": "v7",
+        "time": "09:00",
+        "previous": "v6",
+        "change": "copy change"
+      }
+    ]
+  },
+  "search-api": {
+    "metrics": {
+      "5xx_rate": "15%",
+      "since": "11:00"
+    },
+    "logs": [
+      "11:00 ERROR upstream geocoder timeout"
+    ],
+    "deployments": []
+  },
+  "auth-api": {
+    "metrics": {
+      "5xx_rate": "20%",
+      "since": "16:02"
+    },
+    "logs": [
+      "16:02 ERROR NullPointer in token parser"
+    ],
+    "deployments": [
+      {
+        "version": "v19",
+        "time": "16:00",
+        "previous": "v18",
+        "change": "new token parser"
+      }
+    ]
+  },
+  "report-api": {
+    "metrics": {
+      "5xx_rate": "3%",
+      "since": "08:00"
+    },
+    "logs": [],
+    "deployments": []
+  }
+}

@@ -57,3 +57,9 @@ docker-compose.override.yml
 .env
 .venv/
 __pycache__/
+
+runs/
+data/memory.json
+
+runs/
+data/memory.json
